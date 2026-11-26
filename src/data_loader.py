@@ -85,8 +85,13 @@ def get_attack_category(file_name, class_config):
         if key in file_name:
             return categories[key]
         
-def load_and_preprocess_data(data_dir, class_config):
-    """Load, preprocess, and prepare data for training."""
+def load_and_preprocess_data(data_dir, class_config, return_test_attack_types=False):
+    """Load, preprocess, and prepare data for training.
+
+    If return_test_attack_types is True, also returns a numpy array with the
+    fine-grained (19-class) attack type of every test row, in the same order as
+    X_test. This lets 2- and 6-class runs still be broken down per attack type.
+    """
     train_files = [f"{data_dir}/train/{f}" for f in os.listdir(f"{data_dir}/train") if f.endswith('.csv')]
     test_files = [f"{data_dir}/test/{f}" for f in os.listdir(f"{data_dir}/test") if f.endswith('.csv')]
 
@@ -121,4 +126,8 @@ def load_and_preprocess_data(data_dir, class_config):
     X_val = X_val.reshape(X_val.shape[0], X_val.shape[1], 1)
     X_test = X_test.reshape(X_test.shape[0], X_test.shape[1], 1)
 
+    if return_test_attack_types:
+        test_attack_types = test_df['file'].apply(lambda x: get_attack_category(x, 19)).to_numpy()
+        return (X_train, X_val, X_test, y_train_categorical, y_val_categorical, y_test_categorical,
+                label_encoder, test_attack_types)
     return X_train, X_val, X_test, y_train_categorical, y_val_categorical, y_test_categorical, label_encoder

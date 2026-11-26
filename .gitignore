@@ -1,0 +1,40 @@
+# Dataset files (pcaps and CICIoMT2024 CSVs are far too large for GitHub).
+# Everything under data/ is ignored except the placeholder files that keep
+# the train/ and test/ folders in the repo.
+data/*
+!data/train/
+!data/test/
+data/train/*
+data/test/*
+!data/train/train.txt
+!data/test/test.txt
+
+# Partial downloads from scripts/download_train_data.py
+*.part
+
+# Saved models and benchmark exports (regenerate by training)
+*.keras
+*.h5
+*.tflite
+*.joblib
+*.pkl
+
+# Full console log of run_all.py (~200 MB, over GitHub's 100 MB file limit)
+results/run_log.txt
+# Early runs made with an older main.py, superseded by results/
+results_prelim/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets (e.g. a file holding CIC_TOKEN)
+.env
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,7 @@
+true\predicted,Benign,DDoS,DoS,MQTT,Recon,Spoofing
+Benign,34315,24,13,2,149,3104
+DDoS,16,1065841,849,15,34,9
+DoS,6,500,416120,9,38,3
+MQTT,1131,9,17,62533,19,6
+Recon,1487,2,0,8,25540,639
+Spoofing,536,1,0,1,77,1129
