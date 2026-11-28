@@ -8,6 +8,9 @@
 
 ## Similar Works
 <!-- TODO: add 2 related sources -->
+Source Ciation: A. Anand, S. Rani, D. Anand, H. M. Aljahdali, and D. Kerr, "An Efficient CNN-Based Deep Learning Model to Detect Malware Attacks (CNN-DMA) in 5G-IoT Healthcare Applications," *Sensors*, vol. 21, no. 19, Sept. 2021, Art. no. 6346, doi: 10.3390/s21196346.
+
+Summary:  This paper addresses the vulnerability of sensitive patient data and connected medical devices in 5G-IoT healthcare architectures to malware attacks. The authors propose CNN-DMA, a lightweight 2-layer Convolutional Neural Network trained on the Malimg dataset (9,339 malware samples across 25 families) by converting raw malware binaries into 32 x 32 x 1 grayscale images. Evaluated on a Raspberry Pi 3, the model achieves 99% detection accuracy, outperforming competing deep learning and machine learning baselines. (this is early stage of AI given this is 2021 paper as well.)
 
 ## Small CNNs
 <!-- TODO: architecture table comparing the paper CNN, medium CNN and small CNN (layers, parameters, size), and why we shrank it this way -->
