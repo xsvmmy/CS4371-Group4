@@ -8,9 +8,36 @@
 
 ## Similar Works
 <!-- TODO: add 2 related sources -->
+
+
 Source Ciation: A. Anand, S. Rani, D. Anand, H. M. Aljahdali, and D. Kerr, "An Efficient CNN-Based Deep Learning Model to Detect Malware Attacks (CNN-DMA) in 5G-IoT Healthcare Applications," *Sensors*, vol. 21, no. 19, Sept. 2021, Art. no. 6346, doi: 10.3390/s21196346.
 
+Josh's Article
+
 Summary:  This paper(source above) addresses the vulnerability of sensitive patient data and connected medical devices in 5G-IoT healthcare architectures to malware attacks. The authors propose CNN-DMA, a lightweight 2-layer Convolutional Neural Network trained on the Malimg dataset (9,339 malware samples across 25 families) by converting raw malware binaries into 32 x 32 x 1 grayscale images. Evaluated on a Raspberry Pi 3, the model achieves 99% detection accuracy, outperforming competing deep learning and machine learning baselines. (this is early stage of AI given this is 2021 paper as well.) Converting executable malware binaries into 8-bit grayscale images allows a lightweight, 2-layer CNN to automatically extract spatial texture features and accurately classify malware families in resource-constrained 5G-IoT healthcare environments without relying on manual
+<img width="1544" height="779" alt="image" src="https://github.com/user-attachments/assets/feaf3e2c-bd80-43c9-be8d-bb498c3083c4" />
+
+Signal insertion attacks
+Signal splitting attacks
+Spoofing attack
+Single component attack
+Distributed Denial of Service (DDoS)
+SQL Injections
+Cross-site scripting
+Routing attacks
+Message disclosure
+Message modification
+Eavesdropping
+Replaying attack
+Compromised node attack
+Denial of service (DoS) attack
+
+Other attacks:
+
+Black and gray hole attack: A network is affected by putting an infected node that changes the entries in a routing table containing information of all of its neighboring nodes and the information is being sent to the compromised node. Both Blackhole and Gray hole attacks can be differentiated, as gray hole attacks reply with some data that is non critical to its neighboring nodes whereas black hole attacks do not reply.
+Sybil attack: These attacks modify the entries in a routing table by using an infected sensor that impersonates multiple sensors.
+Social engineering: This type of attack exploits the user in such a way that they share their personal information with the attacker which would benefit the attacker [50].
+Traffic analysis: In this type of attack, intruders just want the information from the characteristics such as locations of both sender and receiver intruder observes and no manipulation of data takes place All the possible attacks on healthcare systems are being discussed above.
 
 
 Roberto's article
