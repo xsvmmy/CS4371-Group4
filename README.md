@@ -1,8 +1,20 @@
 # CS4371-Group4
 
 ## How to Clone the Repo
-<!-- TODO: git clone command, set up the virtual environment, install requirements, download the data, run the experiments -->
+1.On this main page make sure you're on the <>Code tab
+2.Copy the URL for the repository
+3.Open Git Bash
+4.Change the current directory to the location where you want to the cloned directory
+5.Type git clone, and then paste the URL you copied earlier
+  git clone https://github.com/xsvmmy/CS4371-Group4
+6.Enter to create your local clone
 
+Using Gitkraken UI - nice for commit history and branching
+1.Copy the URL for the repository
+2.Open gitkraken and click the folder icon on the upper left
+3.Click on the Clone tab
+4.Paste the repo URL and set the folder location
+5.Clone the repo
 
 ## Overview
 The authors of this paper utilized a convolutional neural network (CNN) to detect cyberattacks based on
