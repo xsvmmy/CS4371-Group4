@@ -18,18 +18,31 @@ Summary:  This paper(source above) addresses the vulnerability of sensitive pati
 <img width="1544" height="779" alt="image" src="https://github.com/user-attachments/assets/feaf3e2c-bd80-43c9-be8d-bb498c3083c4" />
 
 Signal insertion attacks
+
 Signal splitting attacks
+
 Spoofing attack
+
 Single component attack
+
 Distributed Denial of Service (DDoS)
+
 SQL Injections
+
 Cross-site scripting
+
 Routing attacks
+
 Message disclosure
+
 Message modification
+
 Eavesdropping
+
 Replaying attack
+
 Compromised node attack
+
 Denial of service (DoS) attack
 
 Other attacks:
