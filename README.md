@@ -5,7 +5,22 @@
 
 
 ## Overview
-<!-- TODO: what the project is, which paper it builds on, and why model size and speed matter for medical IoT devices -->
+The authors of this paper utilized a convolutional neural network (CNN) to detect cyberattacks based on
+the network traffic of various Internet of Medical Things (IoMT) devices. The model is trained and tested
+on the CICIoMT2024 dataset, which contains network traffic from 40 medical devices. The proposed
+CNN uses a simple structure, consisting of two convolutional layers with 32 and 64 filters respectively,
+each followed by a max pooling layer, and a fully connected layer of 128 neurons before the output
+layer. The model is evaluated on three tasks: binary classification of benign and attack traffic, classifying
+the traffic as benign or one of the 5 attack categories, and identifying all 18 attack types and the benign
+traffic. This paper highlights the highly accurate performance of the CNN compared to alternative
+machine learning frameworks such as Logistic Regression, AdaBoost, Random Forest, and a deep neural
+network. This improvement is shown in the F1-Score for the third evaluated task, where the CNN scores
+a 0.98 whereas the models from the original dataset paper score 0.55 or below. However, the results of
+the comparison models were taken from the original dataset study rather than being rerun by the
+authors under the same conditions. Overall, these results showcase the CNN’s potential as a reliable
+cyber defense for IoMT devices. In the Discussion section of the paper, the authors acknowledge the
+“model's reliance on high-quality, up-to-date training data and the computational expense of CNNs”.
+They suggest that model compression can make the model more practical for real-world, resourcelimited IoMT devices, and other forms of edge computing.
 
 
 
