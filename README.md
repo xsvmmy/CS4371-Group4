@@ -58,6 +58,16 @@ Traffic analysis: In this type of attack, intruders just want the information fr
 All the possible attacks on healthcare systems are being discussed above.
 
 
+
+<img width="1145" height="650" alt="image" src="https://github.com/user-attachments/assets/d008517d-0834-40f4-a410-efadb861a15d" />
+
+
+<img width="979" height="979" alt="image" src="https://github.com/user-attachments/assets/9920c4f7-ba80-4b99-affb-ce721771bc59" />
+
+
+5G-IoT healthcare is an important field, and the security of sensitive information or personal records of the patient is of major importance. The deep neural network with CNN for maintaining security was proposed in this paper. The main focus of the parameters is on fully connected and pooling layers. To capture the different malware families of the image for the protection of sensitive data and information, an efficient method is used. The requirements for a model are to be fit for a fixed number of epochs 20, batch size of 64 samples, and exposure of 25 classes.
+
+
 Roberto's article
 
 (https://www.sciencedirect.com/science/article/pii/S2542660525001453?via%3Dihub)
