@@ -89,7 +89,6 @@ They suggest that model compression can make the model more practical for real-w
 
 
 ## Similar Works
-<!-- TODO: add 2 related sources -->
 
 
 Source Ciation: A. Anand, S. Rani, D. Anand, H. M. Aljahdali, and D. Kerr, "An Efficient CNN-Based Deep Learning Model to Detect Malware Attacks (CNN-DMA) in 5G-IoT Healthcare Applications," *Sensors*, vol. 21, no. 19, Sept. 2021, Art. no. 6346, doi: 10.3390/s21196346.
