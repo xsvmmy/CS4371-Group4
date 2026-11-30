@@ -5,6 +5,23 @@ from sklearn.model_selection import train_test_split
 import os  
 
 # Define attack categories
+#Course Connection: OSI Model, CIA Triad and Packet Filtering
+#The CICIoMT2024 dataset targets IoMT threats across multiple OSI layers, 
+#each targeting different CIA Triad objectives.
+#Examples include:
+#    -Data Link Layer, Layer 2: ARP spoofing that would allows Man in the
+#     middle attacks putting confidentiality and integrity at stake.
+#    -Network Layer, Layer 3: Dos/DDoS affect availability.
+#    -Application Layer, Layer 7: MQTT floods can take advantage of the
+#     publish protocol used by medical sensors to disrupt data collection.
+#Application Areas
+#Traditional firewalls using iptables rely on static rules and known signatures.
+#Due to the large amount of devices typically within a IoMT system this can cause
+#for issues with the broadness of data produced and decrease the effectiveness of
+#security when it comes to detecting more dynamic attacks.This loader prepares 
+#flow-level features(not packet level, looks at several packets from same session/
+#connection) for a CNN based network instrusion detection system (NIDS) that 
+#that complements traditional firewalls.
 ATTACK_CATEGORIES_19 = { 
     'ARP_Spoofing': 'Spoofing',
     'MQTT-DDoS-Connect_Flood': 'MQTT-DDoS-Connect_Flood',
