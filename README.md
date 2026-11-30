@@ -1,5 +1,18 @@
 # CS4371-Group4
+Intro: What was interesting, what we learned, how it applies to our class
+this GitHub repository uses machine learning on the CICIoMT2024 dataset to detect cyberattacks on medical IoT devices.
 
+Lecture 4 (Network Security): The models inspect network traffic layers to identify common attacks like port scans, spoofing, and traffic floods.
+
+Lecture 5 (Packet Filtering): Once the models flag a threat, firewalls like iptables can automatically block the malicious traffic, while encrypted connections protect dataset downloads and AI tool calls.
+
+Lecture 6 (Access Control): The web app and codebase apply basic security hygiene by protecting API keys, validating uploaded data files, and restricting file permissions.
+
+Lecture 7 (Confidentiality & Integrity): Healthcare data rules keep sensitive device logs from leaking (Bell-LaPadula) and stop untrusted traffic or unreviewed AI code from corrupting the models (Biba).
+
+Lecture 8 (Software & Memory Layout): Running the Python scripts loads compiled libraries into memory, making trusted, pinned dependencies essential to prevent malicious code from loading.
+
+Lecture 9 (Runtime Defenses): Built-in OS protections—such as memory randomization, non-executable memory, and sandboxing—protect the application while it processes raw, untrusted network data.
 ## How to Clone the Repo
 
 1.On this main page make sure you're on the <>Code tab
