@@ -132,8 +132,11 @@ Traffic analysis: In this type of attack, intruders just want the information fr
 All the possible attacks on healthcare systems are being discussed above.
 
 Below are the diagrams of how the calculations are done and its precision.
+
 Precision: Defined in the paper as "The actual true predictions over total true predictions made by the model", written as the macro-average across C classes:
+
 Recall: Defined in the paper as "Number of true predictions over an actual number of true predictions made by the model", written as the macro-average across C classes:
+
 <img width="1145" height="650" alt="image" src="https://github.com/user-attachments/assets/d008517d-0834-40f4-a410-efadb861a15d" />
 
 
