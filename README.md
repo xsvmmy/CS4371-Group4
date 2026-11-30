@@ -29,6 +29,23 @@ Lecture 9 (Runtime Defenses): Built-in OS protections—such as memory randomiza
   
 6.Enter to create your local clone
 
+7.Move into the cloned folder
+
+  cd CS4371-Group4
+
+8.Create a virtual environment (Python 3.11)
+
+  python -m venv venv
+
+9.Activate the virtual environment
+
+  source venv/Scripts/activate   (Git Bash on Windows)
+  source venv/bin/activate       (Mac/Linux)
+
+10.Install the required packages
+
+  pip install -r requirements.txt
+
 Using Gitkraken UI - nice for commit history and branching
 
 1.Copy the URL for the repository
