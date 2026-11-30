@@ -288,5 +288,19 @@ Each pair shows our reproduction of the paper's CNN next to our small CNN, both 
 This project evaluated the paper's 1D CNN on the CICIoMT2024 dataset against smaller CNN's and a Random Forest under identical conditions (45 runs across 3 seeds). Our reproduction matched the paper's published metrics, while shrinking the CNN by 7× (down to 0.18 MB) exposed a clear trade off between size, stability, and accuracy. On successful runs, our Small CNN nearly matched the baseline (0.982 vs. 0.986 accuracy on the 19-class task), but reduced capacity caused training instability, with failed seeds dragging down its averages. This issue notably did not get fixed with the greater capacity of the medium CNN.
 
 We also found that high overall accuracy hides rare-class failures: every CNN caught 5% or less of Recon-OS_Scan and Recon-VulScan and frequently misclassified MQTT-Malformed_Data and Recon-Ping_Sweep as benign. Retraining Random Forest on the same data outperformed all CNNs (0.996 accuracy, 0.910 Macro F1, and 31–84% recall on rare attacks, above the 0.733 quoted in the paper), but at 686 MB (3,800× larger than the Small CNN) and ~1.9 ms per flow (~18× slower than the CNNs' ~0.1 ms), it is impractical for constrained medical devices. Ultimately, a 0.18 MB CNN classifying flows in ~0.1 ms (0.70 µs/row batched) offers promising evidence for lightweight edge intrusion detection and pinpoints the exact stability and rare-class bottlenecks for future work.
+
+### What did not go well
+- 4 of 18 small/medium CNN runs failed to train properly (down to 54% accuracy); the paper's CNN never did, and the larger medium CNN did not fix this.
+- High overall accuracy hid rare-class failures (≤5% recall on Recon-OS_Scan and Recon-VulScan for every CNN).
+- The validation split was near-identical to training data, so it could not catch failed runs.
+- Timing was measured on a laptop CPU, not a real medical device, and planned compression (quantization, distillation) was not tested.
+- The paper's comparison models were copied from another study; retraining a Random Forest ourselves gave much better results (0.91 vs 0.73 macro F1).
+
+### Lessons learned
+- Report macro F1 and per-class recall, not just accuracy, on imbalanced data.
+- Run multiple seeds; a single run can make a model look much better or worse than it is.
+- Shrinking a model is a trade-off between size, accuracy, and training stability.
+- Compare models under the same conditions instead of trusting numbers from other papers.
+
 ## Future Work
 Some future work could include knowledge distillation training where a more compact model learns to imitate the behavior of larger, more accurate "teacher" model rather than relying on hard labels. The compact model learns from soft targets/probabilities produced by the teacher model.
