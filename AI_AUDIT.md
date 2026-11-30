@@ -78,3 +78,4 @@ Role is one of: Reviewer, Archaeologist, Student Researcher, Reproducibility Che
 | 51 | 2026-11-28 | Archaeologist | It claimed that models trained on general IoT data performed worse than when tested on medical IoT data | OK | Yes | Reviewed the abstract and experimental results | Roberto Perales |
 | 52 | 2026-11-28 | Archaeologist | It reported that Random Forest was able to get 99.85% accuracy and a 97% F1-score | OK | Yes | Checked Table 8 on page 14 and it was right | Robert Perales |
 | 53 | 2026-11-28 | Archaeologist | It identified improvements involving dataset organization, balancing, and training strategies | OK | yes | Reviewed Sections 5.1 and 5.2 on pages 12–14 and it was right | Roberto Perales |
+| 54 | 2026-11-28 | Student Researcher | Brainstorm ideas for future work section of README taking into account findings | ok | yes | Cross referenced recommendations with results of project and article to ensure that feasibility | Edgar Cavazos |
