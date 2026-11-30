@@ -6,7 +6,7 @@ from datetime import datetime
 
 import numpy as np
 from data_loader import load_and_preprocess_data
-import original_model  # paper's CNN (copy of Securing-Healthcare.../src/model.py)
+import model as paper_model  # paper's CNN (copy of Securing-Healthcare.../src/model.py)
 import new_model       # our smaller CNN
 import rf_model        # Random Forest baseline
 import benchmark
@@ -21,7 +21,7 @@ from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_sc
 # Columns every run_summary row has (blank when they don't apply to a model),
 # so the CSV has the same shape whichever model runs first.
 # Widths of the two CNNs built by new_model.py (base_filters, dense_units). The paper's CNN
-# is 32/64 conv filters with Dense(128) and no BatchNorm (original_model.py).
+# is 32/64 conv filters with Dense(128) and no BatchNorm (model.py).
 #   small  : 16/32 filters, Dense(32)  -> 11,090-11,651 params  (~7x smaller than the paper's)
 #   medium : 24/48 filters, Dense(64)  -> 31,658-32,763 params  (~2.5x smaller; roughly the
 #            geometric midpoint between small and the paper's 80,450-82,643)
@@ -36,7 +36,7 @@ if __name__ == "__main__":
     parser.add_argument("--class_config", type=int, choices=[2, 6, 19], default=2,
                         help="Number of classes for classification (2, 6, or 19)")
     parser.add_argument("--model", choices=["original", "small", "medium", "rf", "rf_full"], default="small",
-                        help="'original' = the paper's CNN (original_model.py), "
+                        help="'original' = the paper's CNN (model.py), "
                              "'small' = our compact CNN (new_model.py, 16/32 filters, Dense(32)), "
                              "'medium' = the same design, wider (new_model.py, 24/48 filters, Dense(64)), "
                              "'rf' = Random Forest trained on the same 80%% of training rows as the CNNs, "
@@ -60,7 +60,7 @@ if __name__ == "__main__":
     tf.keras.utils.set_random_seed(args.seed)
 
     if is_cnn:
-        model_module = original_model if args.model == "original" else new_model
+        model_module = paper_model if args.model == "original" else new_model
         create_cnn_model, train_model = model_module.create_cnn_model, model_module.train_model
         if args.model in NEW_MODEL_WIDTHS:
             base_filters, dense_units = NEW_MODEL_WIDTHS[args.model]
