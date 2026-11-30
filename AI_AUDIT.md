@@ -1,7 +1,11 @@
 AI_AUDIT— Team AI Verification Log
+
 CS 4379H Cryptography, Fall 2026
+
 Team name / number: Group 4
-Paper: Mohammadi et al., "Securing Healthcare with Deep Learning: A CNN-Based Model for medical IoT Threat Detection" (ICIS 2024)
+
+Paper: "Securing Healthcare with Deep Learning: A CNN-Based Model for medical IoT Threat Detection"
+
 AI assistant(s) used:
 - Samantha Hanna: Claude Code Claude Opus 5.5, model id claude-opus-5-5
 
