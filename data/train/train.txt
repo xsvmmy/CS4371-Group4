@@ -1,0 +1,38 @@
+Put the CICIoMT2024 Wi-Fi and MQTT training CSVs (WiFI_and_MQTT/attacks/CSV/train) in this folder.
+Get them from https://www.unb.ca/cic/datasets/iomt-dataset-2024.html (free registration),
+or run: python scripts/download_train_data.py
+
+Required files (51):
+
+Benign
+  Benign_train.pcap.csv
+
+Spoofing
+  ARP_Spoofing_train.pcap.csv
+
+MQTT
+  MQTT-DDoS-Connect_Flood_train.pcap.csv
+  MQTT-DDoS-Publish_Flood_train.pcap.csv
+  MQTT-DoS-Connect_Flood_train.pcap.csv
+  MQTT-DoS-Publish_Flood_train.pcap.csv
+  MQTT-Malformed_Data_train.pcap.csv
+
+Recon
+  Recon-OS_Scan_train.pcap.csv
+  Recon-Ping_Sweep_train.pcap.csv
+  Recon-Port_Scan_train.pcap.csv
+  Recon-VulScan_train.pcap.csv
+
+DDoS
+  TCP_IP-DDoS-ICMP1_train.pcap.csv ... TCP_IP-DDoS-ICMP8_train.pcap.csv  (8 files)
+  TCP_IP-DDoS-SYN1_train.pcap.csv  ... TCP_IP-DDoS-SYN4_train.pcap.csv   (4 files)
+  TCP_IP-DDoS-TCP1_train.pcap.csv  ... TCP_IP-DDoS-TCP4_train.pcap.csv   (4 files)
+  TCP_IP-DDoS-UDP1_train.pcap.csv  ... TCP_IP-DDoS-UDP8_train.pcap.csv   (8 files)
+
+DoS
+  TCP_IP-DoS-ICMP1_train.pcap.csv ... TCP_IP-DoS-ICMP4_train.pcap.csv  (4 files)
+  TCP_IP-DoS-SYN1_train.pcap.csv  ... TCP_IP-DoS-SYN4_train.pcap.csv   (4 files)
+  TCP_IP-DoS-TCP1_train.pcap.csv  ... TCP_IP-DoS-TCP4_train.pcap.csv   (4 files)
+  TCP_IP-DoS-UDP1_train.pcap.csv  ... TCP_IP-DoS-UDP4_train.pcap.csv   (4 files)
+
+Note: the train split has numbered parts for the DDoS/DoS files; the test split does not (see data/test/test.txt).

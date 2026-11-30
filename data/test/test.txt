@@ -1,0 +1,40 @@
+Put the CICIoMT2024 Wi-Fi and MQTT test CSVs (WiFI_and_MQTT/attacks/CSV/test) in this folder.
+Get them from https://www.unb.ca/cic/datasets/iomt-dataset-2024.html (free registration),
+or run: python scripts/download_train_data.py --out data/test --url "https://cicresearch.ca/IOTDataset/CICIoMT2024/browse.php?p=WiFI_and_MQTT%2Fattacks%2FCSV%2Ftest"
+
+Required files (21):
+
+Benign
+  Benign_test.pcap.csv
+
+Spoofing
+  ARP_Spoofing_test.pcap.csv
+
+MQTT
+  MQTT-DDoS-Connect_Flood_test.pcap.csv
+  MQTT-DDoS-Publish_Flood_test.pcap.csv
+  MQTT-DoS-Connect_Flood_test.pcap.csv
+  MQTT-DoS-Publish_Flood_test.pcap.csv
+  MQTT-Malformed_Data_test.pcap.csv
+
+Recon
+  Recon-OS_Scan_test.pcap.csv
+  Recon-Ping_Sweep_test.pcap.csv
+  Recon-Port_Scan_test.pcap.csv
+  Recon-VulScan_test.pcap.csv
+
+DDoS
+  TCP_IP-DDoS-ICMP1_test.pcap.csv
+  TCP_IP-DDoS-ICMP2_test.pcap.csv
+  TCP_IP-DDoS-SYN_test.pcap.csv
+  TCP_IP-DDoS-TCP_test.pcap.csv
+  TCP_IP-DDoS-UDP1_test.pcap.csv
+  TCP_IP-DDoS-UDP2_test.pcap.csv
+
+DoS
+  TCP_IP-DoS-ICMP_test.pcap.csv
+  TCP_IP-DoS-SYN_test.pcap.csv
+  TCP_IP-DoS-TCP_test.pcap.csv
+  TCP_IP-DoS-UDP_test.pcap.csv
+
+Note: unlike the train split (51 files), the test split has fewer, mostly unnumbered DDoS/DoS files.
