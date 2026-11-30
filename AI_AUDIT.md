@@ -80,3 +80,10 @@ Role is one of: Reviewer, Archaeologist, Student Researcher, Reproducibility Che
 | 52 | 2026-11-28 | Archaeologist | It reported that Random Forest was able to get 99.85% accuracy and a 97% F1-score | OK | Yes | Checked Table 8 on page 14 and it was right | Robert Perales |
 | 53 | 2026-11-28 | Archaeologist | It identified improvements involving dataset organization, balancing, and training strategies | OK | yes | Reviewed Sections 5.1 and 5.2 on pages 12–14 and it was right | Roberto Perales |
 | 54 | 2026-11-28 | Student Researcher | Brainstorm ideas for future work section of README taking into account findings | ok | yes | Cross referenced recommendations with results of project and article to ensure that feasibility | Edgar Cavazos |
+| 55 |11/25/26 |Student Researcher| The article I took is credible and reliable peer reviewed | OK | Yes | Checked ISSN and Index/authors | Josh P. |
+| 56 | 11/27/26|Student Researcher| Brainstorming and verifying datasets, compared them. | OK | Yes | Checked ISSN and Index/authors | Josh P. |
+| 57 | 11/28/26|Student Researcher| Yes | Ai produced a shorter summary for me to cover the important details. |OK | Yes | Read entire paper, looked into their diagrams, replaced some sentences for details the AI included I found not worth |Josh P.|
+| 58 |11/29/26 | Reviewer | Corrected grammar Reviewing grammar for retyped summaries| OK | Yes | Read sources and read the summary | Josh P. |
+| 59 |11/29/26 | Reviewer | Told me what was missing and what needed to be finished | Coding, project completion | Yes | Ran the programs and UI | Josh P. |
+| 60 |11/25/26 | | | | | | |
+
