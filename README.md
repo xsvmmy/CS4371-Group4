@@ -334,4 +334,4 @@ We also found that high overall accuracy hides rare-class failures: every CNN ca
 ## Future Work
 Some future work could include knowledge distillation training where a more compact model learns to imitate the behavior of larger, more accurate "teacher" model rather than relying on hard labels. The compact model learns from soft targets/probabilities produced by the teacher model.
 
-The Streamlit UI (`src/app.py`) is still a work in progress. Next steps are saving the preprocessing scaler with the trained model so detection works without the full training data, and letting users pick between the small, medium, paper CNN and Random Forest models.
+Another area of future work could include expanding the threat detection in the Streamlit UI (`src/app.py`), which currently only uses the Small CNN on the 2-class task. Users could choose between the small, medium, paper CNN and Random Forest models, and the preprocessing scaler could be saved with the trained model so detection works without the full training data.
