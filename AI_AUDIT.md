@@ -2,7 +2,8 @@ AI_AUDIT— Team AI Verification Log
 CS 4379H Cryptography, Fall 2026
 Team name / number: Group 4
 Paper: Mohammadi et al., "Securing Healthcare with Deep Learning: A CNN-Based Model for medical IoT Threat Detection" (ICIS 2024)
-AI assistant(s) used (name and version, e.g., “ChatGPT (GPT-5), Claude (Sonnet 5)”): Claude Code (Claude Opus 5.5, model id claude-opus-5-5)
+AI assistant(s) used:
+- Samantha Hanna: Claude Code (Claude Opus 5.5, model id claude-opus-5-5
 How to use this log
 AI use in this project is required, not banned. Every AI output your team relies on (a claim you repeat, a citation you include, code you commit, an idea
 you adopt) must appear here as one row, whether or not it turned out to be correct. You do not need to log throwaway drafts or outputs you discarded
