@@ -11,7 +11,13 @@ import new_model       # our smaller CNN
 import rf_model        # Random Forest baseline
 import benchmark
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, classification_report, confusion_matrix
-
+#Course connection: Availability
+#In this file we have benchmark.time_per_attack_type that track response time
+#for attacks, and the same is done with latency. Tracking these two figures
+#aids in the determining availability as a summary is constructed based off
+#of results to determine whether the smaller model is fast enough to deal
+#with a surge of traffic and provide real time results.
+#
 # Columns every run_summary row has (blank when they don't apply to a model),
 # so the CSV has the same shape whichever model runs first.
 # Widths of the two CNNs built by new_model.py (base_filters, dense_units). The paper's CNN
