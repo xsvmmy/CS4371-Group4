@@ -1,5 +1,6 @@
 # CS4371-Group4
 Intro: What was interesting, what we learned, how it applies to our class
+
 this GitHub repository uses machine learning on the CICIoMT2024 dataset to detect cyberattacks on medical IoT devices.
 
 Lecture 4 (Network Security): The models inspect network traffic layers to identify common attacks like port scans, spoofing, and traffic floods
@@ -83,9 +84,11 @@ They suggest that model compression can make the model more practical for real-w
 
 Source Ciation: A. Anand, S. Rani, D. Anand, H. M. Aljahdali, and D. Kerr, "An Efficient CNN-Based Deep Learning Model to Detect Malware Attacks (CNN-DMA) in 5G-IoT Healthcare Applications," *Sensors*, vol. 21, no. 19, Sept. 2021, Art. no. 6346, doi: 10.3390/s21196346.
 
+https://www.mdpi.com/1424-8220/21/19/6346
+
 Josh's Article
 
-Summary:  This paper(source above) addresses the vulnerability of sensitive patient data and connected medical devices in 5G-IoT healthcare architectures to malware attacks. The authors propose CNN-DMA, a lightweight 2-layer Convolutional Neural Network trained on the Malimg dataset (9,339 malware samples across 25 families) by converting raw malware binaries into 32 x 32 x 1 grayscale images. Evaluated on a Raspberry Pi 3, the model achieves 99% detection accuracy, outperforming competing deep learning and machine learning baselines. (this is early stage of AI given this is 2021 paper as well.) Converting executable malware binaries into 8-bit grayscale images allows a lightweight, 2-layer CNN to automatically extract spatial texture features and accurately classify malware families in resource-constrained 5G-IoT healthcare environments without relying on manual
+Summary:  This paper(source above), 2021  addresses the vulnerability of sensitive patient data and connected medical devices in 5G-IoT healthcare architectures to malware attacks. The authors propose CNN-DMA, a lightweight 2-layer Convolutional Neural Network trained on the Malimg dataset (9,339 malware samples across 25 families) by converting raw malware binaries into 32 x 32 x 1 grayscale images. Evaluated on a Raspberry Pi 3, the model achieves 99% detection accuracy, outperforming competing deep learning and machine learning baselines. Converting executable malware binaries into 8-bit grayscale images allows a lightweight, 2-layer CNN to automatically extract spatial texture features and accurately classify malware families in resource-constrained 5G-IoT healthcare environments without relying on manual classifications.
 <img width="1544" height="779" alt="image" src="https://github.com/user-attachments/assets/feaf3e2c-bd80-43c9-be8d-bb498c3083c4" />
 Attacks are as listed: 
 
