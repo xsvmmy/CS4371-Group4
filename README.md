@@ -58,33 +58,6 @@ Using Gitkraken UI - nice for commit history and branching
 
 5.Clone the repo
 
-## How to Run
-
-**1. Set up Python (3.11) and install packages**
-```bash
-cd CS4371-Group4
-python3 -m venv venv
-source venv/bin/activate        # Windows: venv\Scripts\activate
-pip install -r requirements.txt
-```
-
-**2. Get the dataset.** The CICIoMT2024 CSVs are too large for GitHub. See [data/train/train.txt](data/train/train.txt) and [data/test/test.txt](data/test/test.txt) for which files to download and where to put them.
-
-**3. Run the experiments** (from the `src/` folder)
-```bash
-cd src
-python main.py --model small --class_config 19 --seed 1   # one run
-python run_all.py                                         # all 45 runs (takes days)
-python make_charts.py                                     # rebuild charts in results/figures/
-```
-`--model` can be `small`, `medium`, `original`, `rf` or `rf_full`; `--class_config` can be `2`, `6` or `19`.
-
-**4. Run the UI** *(work in progress)*
-```bash
-streamlit run src/app.py        # from the repo root; opens http://localhost:8501
-```
-The results and charts work right after cloning. **Run Threat Detection** also needs a trained small CNN in `results/models/` (run `python main.py --model small --class_config 2 --seed 1` first) and the training CSVs in `data/train/`. Then upload one of the test CSVs.
-
 ## Overview
 The authors of this paper utilized a convolutional neural network (CNN) to detect cyberattacks based on
 the network traffic of various Internet of Medical Things (IoMT) devices. The model is trained and tested
