@@ -3,7 +3,11 @@ from tensorflow.keras.models import Sequential
 from tensorflow.keras.layers import (Input, Conv1D, BatchNormalization, Activation,
                                      MaxPooling1D, Flatten, Dense)
 
-
+#Course Connection: Software security and availability
+#Reducing the size of the model by reducing the amount of parameters
+#addresses availability concerns with the limited power that medical devices have.
+#A smaller parameter set to work with has the model be set to more specified
+#categories of attacks that static firewalls would struggle to detect.
 def create_cnn_model(input_shape, num_classes, base_filters=16, dense_units=32):
     """Compact 1D-CNN for IoMT intrusion detection (a smaller variant of the paper's model).
 
