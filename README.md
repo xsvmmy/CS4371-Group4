@@ -12,7 +12,7 @@
 
 5.Type git clone, and then paste the URL you copied earlier
 
-  git clone https://github.com/xsvmmy/CS4371-Group4
+  git clone https://github.com/xsvmmy/CS4371-Group4.git
   
 6.Enter to create your local clone
 
