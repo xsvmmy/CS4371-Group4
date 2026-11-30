@@ -3,17 +3,17 @@ Intro: What was interesting, what we learned, how it applies to our class
 
 this GitHub repository uses machine learning on the CICIoMT2024 dataset to detect cyberattacks on medical IoT devices.
 
-Lecture 4 (Network Security): The models inspect network traffic layers to identify common attacks like port scans, spoofing, and traffic floods
+L4 (Network Security): The models inspect network traffic layers to identify common attacks like port scans, spoofing, and traffic floods
 
-Lecture 5 (Packet Filtering): Once the models flag a threat, firewalls like iptables can automatically block the malicious traffic, while encrypted connections protect dataset downloads and AI tool calls
+L5 (Packet Filtering): Once the models flag a threat, firewalls like iptables can automatically block the malicious traffic, while encrypted connections protect dataset downloads and AI tool calls
 
-Lecture 6 (Access Control): The web app and codebase apply basic security hygiene by protecting API keys, validating uploaded data files, and restricting file permissions
+L6 (Access Control): The web app and codebase apply basic security hygiene by protecting API keys, validating uploaded data files, and restricting file permissions
 
-Lecture 7 (Confidentiality & Integrity): Healthcare data rules keep sensitive device logs from leaking  and stop untrusted traffic or unreviewed AI code from corrupting the models
+L7 (Confidentiality & Integrity): Healthcare data rules keep sensitive device logs from leaking  and stop untrusted traffic or unreviewed AI code from corrupting the models
 
-Lecture 8 (Software & Memory Layout): Running the Python scripts loads compiled libraries into memory, making trusted, pinned dependencies essential to prevent malicious code from loading
+L8 (Software & Memory Layout): Running the Python scripts loads compiled libraries into memory, making trusted, pinned dependencies essential to prevent malicious code from loading
 
-Lecture 9 (Runtime Defenses): Built-in OS protections—such as memory randomization, non-executable memory, and sandboxing—protect the application while it processes raw, untrusted network data
+L9 (Runtime Defenses): Built-in OS protections—such as memory randomization, non-executable memory, and sandboxing—protect the application while it processes raw, untrusted network data
 ## How to Clone the Repo
 
 1.On this main page make sure you're on the <>Code tab
@@ -92,42 +92,42 @@ Summary:  This paper(source above), published in 2021  addresses the vulnerabili
 <img width="1544" height="779" alt="image" src="https://github.com/user-attachments/assets/feaf3e2c-bd80-43c9-be8d-bb498c3083c4" />
 Attacks are as listed: 
 
-Signal insertion attacks
+- Signal insertion attacks
 
-Signal splitting attacks
+- Signal splitting attacks
 
-Spoofing attack
+- Spoofing attack
 
-Single component attack
+- Single component attack
 
-Distributed Denial of Service (DDoS)
+- Distributed Denial of Service (DDoS)
 
-SQL Injections
+- SQL Injections
 
-Cross-site scripting
+- Cross-site scripting
 
-Routing attacks
+- Routing attacks
 
-Message disclosure
+- Message disclosure
 
-Message modification
+- Message modification
 
-Eavesdropping
+- Eavesdropping
 
-Replaying attack
+- Replaying attack
 
-Compromised node attack
+- Compromised node attack
 
-Denial of service (DoS) attack
+- Denial of service (DoS) attack
 
 Other attacks:
 
-Black and gray hole attack: A network is affected by putting an infected node that changes the entries in a routing table containing information of all of its neighboring nodes and the information is being sent to the compromised node. Both Blackhole and Gray hole attacks can be differentiated, as gray hole attacks reply with some data that is non critical to its neighboring nodes whereas black hole attacks do not reply.
-Sybil attack: These attacks modify the entries in a routing table by using an infected sensor that impersonates multiple sensors.
+- Black and gray hole attack: A network is affected by putting an infected node that changes the entries in a routing table containing information of all of its neighboring nodes and the information is being sent to the compromised node. Both Blackhole and Gray hole attacks can be differentiated, as gray hole attacks reply with some data that is non critical to its neighboring nodes whereas black hole attacks do not reply.
+- Sybil attack: These attacks modify the entries in a routing table by using an infected sensor that impersonates multiple sensors.
 
-Social engineering: This type of attack exploits the user in such a way that they share their personal information with the attacker which would benefit the attacker [50].
+- Social engineering: This type of attack exploits the user in such a way that they share their personal information with the attacker which would benefit the attacker [50].
 
-Traffic analysis: In this type of attack, intruders just want the information from the characteristics such as locations of both sender and receiver intruder observes and no manipulation of data takes place 
+- Traffic analysis: In this type of attack, intruders just want the information from the characteristics such as locations of both sender and receiver intruder observes and no manipulation of data takes place 
 
 All the possible attacks on healthcare systems are being discussed above.
 
