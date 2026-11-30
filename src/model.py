@@ -1,7 +1,17 @@
 import tensorflow as tf
 from tensorflow.keras.models import Sequential
 from tensorflow.keras.layers import Conv1D, MaxPooling1D, Flatten, Dense
-
+#Course connection: IoMT resource contraints and detection
+#The CICIoMT2024 depicts how having substantial data to train upon
+#increases the likelihood of detection of various attack categories.
+#In this case outperforming traditional ML methods such as random
+#forest or logistic regression.
+#Application Areas:
+#CNN models are computationally expensive and the deices that 
+#the IoMT system is made up of does not typically have the
+#capacity to support such a model. This promotes further
+#research into developing smaller and more efficient cnn
+#models for IoMT as they show promising results.
 def create_cnn_model(input_shape, num_classes):
     """Create and compile the CNN model."""
     model = Sequential()
