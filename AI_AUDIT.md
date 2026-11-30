@@ -72,3 +72,11 @@ Role is one of: Reviewer, Archaeologist, Student Researcher, Reproducibility Che
 | 45 | 2026-11-29 | Reviewer | README Results numbers: false alarms 2,488 vs 3,445 (paper Fig 2: 2,834); ~3,100 Benign→Spoofing; ~8,000 vs ~1,350 DDoS/DoS errors; CNNs ≤5% recall on OS_Scan and VulScan; RF 31–84% on rare classes | OK | yes | Checked against results/confusion/*.csv and per_class_metrics.csv | Samantha Hanna |
 | 46 | 2026-11-29 | Reviewer | README Small CNNs and Setup sections: architecture table, parameter counts, sizes, dataset sizes, hardware | OK | yes | Matched against run_summary.csv and the code | Samantha Hanna |
 | 47 | 2026-11-29 | Reproducibility Checker | Git instruction `git pull --no-edit origin main` to merge a teammate's README edits | OC | yes | Only works when a pull strategy is already configured. It failed with "Need to specify how to reconcile divergent branches"; corrected to `git pull --no-rebase --no-edit`, which worked (merge commit 2aa74f8) | Samantha Hanna |
+| 48 | 2026-11-28 | Archaeologist | It suggested a contemporary research article that was closely related to the original paper of our project | OK | yes | Read the paper's released code and requirements file | Roberto Perales |
+| 49 | 2026-11-28 | Archaeologist | It claimed that the article specifically cited our original project research paper | OK | yes | Checked reference (40) on page 18 of the paper | Roberto Perales |
+| 50 | 2026-11-28 | Archaeologist | It explained that a weighted performance metrics can mislead when certain attack types
+are more common than others | OK | yes | Reviewed section 2.2 on page 3 | Roberto Perales |
+| 51 | 2026-11-28 | Archaeologist | It claimed that models trained on general IoT data performed worse than when tested on
+medical IoT data | OK | Yes | Reviewed the abstract and experimental results | Roberto Perales |
+| 52 | 2026-11-28 | Archaeologist | It reported that Random Forest was able to get 99.85% accuracy and a 97% F1-score | OK | Yes | Checked Table 8 on page 14 and it was right | Robert Perales |
+| 53 | 2026-11-28 | Archaeologist | It identified improvements involving dataset organization, balancing, and training strategies | OK | yes | Reviewed Sections 5.1 and 5.2 on pages 12–14 and it was right | Roberto Perales |
